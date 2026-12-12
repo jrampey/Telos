@@ -98,7 +98,7 @@ These strengths should shape how I approach leadership and decisions: hold convi
 - G8: Clean up handoffs between departments so the client journey feels coherent and excellent rather than fragmented by internal organizational boundaries.
 - G9: Implement KPIs that reveal rework, duplication of effort, repeated requests, bottlenecks, and poor handoffs.
 - G10: Build and maintain a clear product roadmap that moves the company from reactive client-driven prioritization toward proactive product leadership.
-- G11: Improve product and QA execution through clearer prioritization, decision-making, automation, and alignment to company objectives.
+- G11: Improve product execution through clearer prioritization, decision-making, automation, and alignment to company objectives.
 - G12: Maintain strong awareness of the healthcare revenue-cycle-management market, competitors, regulatory changes, and emerging technology.
 
 ### Technical & Creative
@@ -137,7 +137,7 @@ These strengths should shape how I approach leadership and decisions: hold convi
 - Role: Senior Director of Product Management.
 - Industry: Healthcare technology / Revenue Cycle Management (RCM).
 - Company context: ImagineSoftware / ImagineOne.
-- Core areas of attention include product strategy, QA and automation, client experience, prioritization, integrations, healthcare workflows, credentialing, and revenue-cycle technology.
+- Core areas of attention include product strategy, client experience, prioritization, integrations, healthcare workflows, credentialing, and revenue-cycle technology.
 - Joseph regularly tracks competitors and adjacent companies in the RCM market.
 - Executive communication should emphasize business impact, measurable outcomes, tradeoffs, dependencies, and recommended next actions.
 - Product recommendations should connect back to company objectives rather than treating feature requests as inherently valuable.
@@ -175,7 +175,6 @@ These are project families rather than guaranteed current-state claims. Verify s
 - Product roadmap and prioritization.
 - Departmental handoffs and client journey.
 - KPI development.
-- QA and automation roadmap.
 - Healthcare RCM competitive intelligence.
 - Integration and workflow improvements.
 
@@ -264,7 +263,6 @@ Useful metrics should evolve as goals become measurable. Current categories wort
 - K1: Product roadmap delivery against strategic objectives.
 - K2: Cross-department rework / repeat-request rate.
 - K3: Handoff cycle time and failure rate.
-- K4: QA automation coverage and escaped defect trends.
 - K5: Household high-interest debt balance and interest cost.
 - K6: Protected family/personal time versus recurring work obligations.
 - K7: Completion/progress of high-value home and technical projects.
@@ -488,6 +486,8 @@ When maintaining this file:
 7. Date major directional changes when useful.
 
 ## LOG
+
+- 2026-12-12: Removed QA responsibilities and QA-specific metrics to reflect Joseph’s current Senior Director of Product Management role.
 
 - 2026-12-12: Added Ava's cheerleading team and Carolina Nationals milestone.
 
