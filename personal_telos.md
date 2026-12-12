@@ -17,7 +17,7 @@ Use this file as a baseline, not as a frozen biography. Prefer durable context h
 - Lives in the Waxhaw / greater Charlotte, North Carolina area.
 - Married to Katie (born January 8, 1986).
 - Children:
-  - Ava, born November 7, 2018.
+  - Ava, born November 7, 2018. Participates in all-star cheerleading at Omni Elite Athletix on the Mini McQueens (Tar Heel blue and Tennessee orange).
   - Fox, born January 29, 2023.
 - Family is a central priority and many decisions should be evaluated in terms of their effect on family time, stability, experiences, and the children's development.
 - Joseph is a Protestant Christian. Faith is an important part of family life, parenting, education, and how he thinks about purpose and responsibility.
@@ -280,6 +280,14 @@ Metrics should not be invented when source data is unavailable.
 - Continue building a family-centered home environment through gardening, outdoor projects, organization, homeschooling, and shared traditions.
 - Use TELOS as durable context so future AI work can begin with an understanding of Joseph's priorities instead of reconstructing them from scratch.
 
+## FAMILY MILESTONES
+
+### Ava — Carolina Nationals, December 12–13, 2026
+- All-star cheerleading competition in Concord, North Carolina.
+- Gym: Omni Elite Athletix; team: Mini McQueens.
+- Division: USASF Cheer Elite, Level 1 Mini.
+- Competition results have not yet been recorded.
+
 ## MEMORABLE FAMILY QUOTES
 
 A place to preserve the funny, meaningful, and distinctly-us things said in ordinary family life. Quotes are grouped by child so each can grow into a collection over time.
@@ -480,5 +488,7 @@ When maintaining this file:
 7. Date major directional changes when useful.
 
 ## LOG
+
+- 2026-12-12: Added Ava's cheerleading team and Carolina Nationals milestone.
 
 - 2026-10-03: Replaced the upstream example personal TELOS with Joseph Rampey's baseline context derived from his stated preferences, ongoing work, recurring projects, family priorities, professional mission, and established conversation history.
