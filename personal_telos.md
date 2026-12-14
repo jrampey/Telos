@@ -184,6 +184,11 @@ These are project families rather than guaranteed current-state claims. Verify s
 - Alternate, regional, prototype, translation, unlicensed, and other special categories should remain clearly identifiable.
 - Changes should be tested carefully before Update All or other destructive/broad application.
 
+### Cheer Assistant
+- Track the Mini McQueens' progress throughout the cheer season and surface score updates when available.
+- Provide downloadable PDF summaries for people who cannot access the site.
+- Supports family engagement and preserving milestones (G1, G6, G14).
+
 ### Home Infrastructure
 - Home server and Docker services.
 - Pi-hole and network-level ad blocking.
@@ -255,6 +260,7 @@ These are project families rather than guaranteed current-state claims. Verify s
 - For complex decisions, make tradeoffs explicit.
 - Avoid repeating information Joseph already supplied unless it is needed to explain the conclusion.
 - Use current connected data for volatile facts when available rather than relying on this baseline.
+- Treat personal TELOS as the durable baseline and ChatGPT memory as working context. Reconcile them regularly using the latest confirmed information; report incomplete access, flag unresolved conflicts, and do not infer deletions from missing memory.
 
 ## METRICS
 
@@ -486,6 +492,8 @@ When maintaining this file:
 7. Date major directional changes when useful.
 
 ## LOG
+
+- 2026-12-13: Added the Cheer Assistant project purpose and the agreed TELOS/ChatGPT memory reconciliation policy. Reviewed family, professional, and personal direction; preserved existing context.
 
 - 2026-12-12: Removed QA responsibilities and QA-specific metrics to reflect Joseph’s current Senior Director of Product Management role.
 
